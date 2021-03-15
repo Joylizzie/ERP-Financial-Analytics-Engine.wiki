@@ -25,8 +25,6 @@ This project will show step by step, designing and creating a financial database
 with random financial data, and performing a variety of financial analyses using tools such as Excel,
 Tableau, and custom Python code. I will emphasize using automation to reduce repetitious manual work.
 
-Henry: I don't get this. In the real world, the data would flow into a database. When someone bought something, you would not enter it intno a database. It would flow into a databse
-
 <h2> Technical Environment</h2>
 
 1.Database: Postgresql
